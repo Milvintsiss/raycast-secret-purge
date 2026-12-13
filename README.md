@@ -106,3 +106,11 @@ or `zip`. An e-mail address copied on its own is not a link and is kept.
 Raycast v1 keeps its clipboard history in `~/Library/Application Support/com.raycast.macos/raycast-enc.sqlite`,
 encrypted with SQLCipher 4. The passphrase is the hex SHA-256 of the Keychain item `Raycast` / `database_key` followed
 by a fixed salt, as found by [raybridge](https://github.com/jlokos/raybridge).
+
+## License
+
+Copyright (C) 2026 [Milvintsiss](https://github.com/Milvintsiss).
+
+Licensed under the [GNU General Public License v3.0 or later](LICENSE). You may use, modify and redistribute this
+program, including commercially, provided that any program that includes or modifies it is also distributed as open
+source under the GPL, with its source code, and that the copyright and license notices crediting the author are kept.

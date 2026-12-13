@@ -1,4 +1,7 @@
 // raycast-secret-purge
+// Copyright (C) 2026 Milvintsiss (https://github.com/Milvintsiss)
+// SPDX-License-Identifier: GPL-3.0-or-later
+// This program is free software under the GNU GPL v3 or later; see LICENSE. It comes with NO WARRANTY.
 //
 // Removes Raycast (v1, macOS) clipboard-history entries that look like passwords
 // or API keys once they are older than N minutes. Everything else is kept.

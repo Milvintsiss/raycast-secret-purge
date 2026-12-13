@@ -1,4 +1,7 @@
 #!/bin/zsh
+# Copyright (C) 2026 Milvintsiss (https://github.com/Milvintsiss)
+# SPDX-License-Identifier: GPL-3.0-or-later
+# This program is free software under the GNU GPL v3 or later; see LICENSE. It comes with NO WARRANTY.
 # Installs raycast-secret-purge and a LaunchAgent that runs it every 10 minutes.
 #   ./install.sh            install (or update) and start
 #   PERSONAL=1 ./install.sh  same, also removing links that hold personal data (--personal)
