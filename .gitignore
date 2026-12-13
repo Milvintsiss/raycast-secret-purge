@@ -1,0 +1,14 @@
+# Build output
+/raycast-secret-purge
+*.dSYM/
+.build/
+
+# Never commit databases, backups or keys
+*.sqlite
+*.sqlite-*
+*.db
+*.key
+*.pass
+
+# macOS
+.DS_Store
