@@ -12,9 +12,12 @@ directly in Raycast's encrypted database, the entries that look like secrets.
 
 ## Requirements
 
-- macOS, Raycast **v1** (tested on 1.104). Raycast v2 uses another database format and is not supported.
+- macOS, Raycast **v1**. Raycast v2 uses another database format and is not supported.
 - Xcode Command Line Tools (`xcode-select --install`)
 - Homebrew SQLCipher: `brew install sqlcipher`
+
+Tested on an Intel Mac with Raycast 1.104.39, SQLCipher 4.21.0, OpenSSL 4.1.0 and Swift 5.9.2. The build on Apple
+Silicon has not been tested yet.
 
 ## Install
 
